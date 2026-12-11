@@ -1,11 +1,14 @@
 Checks: >
         -*,
         bugprone-*, 
+        -bugprone-macro-parentheses,
         cppcoreguidelines-*, 
         -cppcoreguidelines-avoid-c-arrays,
+        -cppcoreguidelines-macro-usage,
         -cppcoreguidelines-pro-bounds-constant-array-index,
         -cppcoreguidelines-pro-bounds-pointer-arithmetic,
         -cppcoreguidelines-pro-type-union-access,
+        -cppcoreguidelines-pro-bounds-avoid-unchecked-container-access
 
 CheckOptions:
     - key: readability-identifier-naming.DefaultCase

@@ -1,3 +1,8 @@
 # Fragment common to C and C++ source files
 CompileFlags:
     Add: [-D _DEBUG ]
+Diagnostics:
+  UnusedIncludes: Strict
+  MissingIncludes: Strict
+  Includes:
+    IgnoreHeader: .*\.hpp
