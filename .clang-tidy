@@ -1,8 +1,9 @@
 Checks: >
+        -*,
         bugprone-*, 
         cppcoreguidelines-*, 
         -cppcoreguidelines-avoid-c-arrays,
-        -cppcoreguidelines-pro-bounds-constant-array-index
+        -cppcoreguidelines-pro-bounds-constant-array-index,
         -cppcoreguidelines-pro-bounds-pointer-arithmetic,
         -cppcoreguidelines-pro-type-union-access,
 
